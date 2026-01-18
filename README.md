@@ -14,14 +14,8 @@ Texturify AI makes internal custom texture creation possible in Unity by harness
 
 (https://youtu.be/wpuMEnOSP80)
 
-<div align="left">
-      <a href="https://youtu.be/wpuMEnOSP80">
-     <img 
-      src="https://img.youtube.com/vi/wpuMEnOSP80/0.jpg" 
-      alt="Everything Is AWESOME" 
-      style="width:40%;">
-      </a>
-    </div>
+[![Video](https://github.com/user-attachments/assets/1ba071f7-e341-41de-8af1-689451bfd459)](https://youtu.be/wpuMEnOSP80)
+
 
 
 
